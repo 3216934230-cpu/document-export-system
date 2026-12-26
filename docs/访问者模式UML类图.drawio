@@ -1,0 +1,199 @@
+<mxfile host="localhost">
+  <diagram id="15p0hgmz-kqmk" name="Page-1">
+    <mxGraphModel dx="1274" dy="765" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" parent="1" style="fillColor=#FFFFFF;strokeColor=none;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="756" width="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«客户端» · 业务入口&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;DocumentExportService&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="144" width="284" x="24" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="client-method-divider" parent="client" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="284" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="client-methods" parent="client" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ export(List&amp;lt;Path&amp;gt;, Path,&lt;br&gt;&amp;nbsp;&amp;nbsp;List&amp;lt;ExportFormat&amp;gt;): ExportResult&lt;br&gt;+ scanInputDirectory(Path): List&amp;lt;Path&amp;gt;&lt;br&gt;+ isSupportedInput(Path): boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="86" width="284" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«interface» · 抽象访问者&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;DocumentVisitor&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="144" width="330" x="358" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-method-divider" parent="visitor" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="330" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-methods" parent="visitor" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ visit(Paragraph paragraph): void&lt;br&gt;+ visit(Table table): void&lt;br&gt;+ getResult(): byte[]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="330" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="document" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«对象结构»&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;Document&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="144" width="316" x="1090" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="document-field-divider" parent="document" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="316" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="document-fields" parent="document" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;- elements: List&amp;lt;DocumentElement&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29" width="316" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="document-method-divider" parent="document" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="316" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="document-methods" parent="document" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ addElement(DocumentElement): void&lt;br&gt;+ accept(DocumentVisitor): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="316" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="element" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«抽象类» · 抽象元素&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;&lt;i&gt;DocumentElement&lt;/i&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="336" x="1080" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="element-method-divider" parent="element" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="336" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="element-methods" parent="element" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ accept(DocumentVisitor): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29" width="336" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="paragraph" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«具体元素»&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;Paragraph&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="166" width="196" x="1038" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="paragraph-field-divider" parent="paragraph" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="paragraph-fields" parent="paragraph" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;- text: String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29" width="196" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="paragraph-method-divider" parent="paragraph" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="paragraph-methods" parent="paragraph" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ getText(): String&lt;br&gt;+ accept(DocumentVisitor):&lt;br&gt;&amp;nbsp;&amp;nbsp;void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="196" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="table" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«具体元素»&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;Table&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="204" width="196" x="1250" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="table-field-divider" parent="table" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="table-fields" parent="table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;- headers: String[]&lt;br&gt;- rows: String[][]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="196" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="table-method-divider" parent="table" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="table-methods" parent="table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ getHeaders(): String[]&lt;br&gt;+ getRows(): String[][]&lt;br&gt;+ accept(DocumentVisitor):&lt;br&gt;&amp;nbsp;&amp;nbsp;void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="86" width="196" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="txt" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«具体访问者»&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;TxtExportVisitor&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="184" width="196" x="17" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="txt-field-divider" parent="txt" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="txt-fields" parent="txt" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;- text: StringBuilder&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29" width="196" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="txt-method-divider" parent="txt" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="txt-methods" parent="txt" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ visit(Paragraph): void&lt;br&gt;+ visit(Table): void&lt;br&gt;+ getResult(): byte[]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="196" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="docx" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«具体访问者»&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;DocxExportVisitor&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="184" width="196" x="221" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="docx-field-divider" parent="docx" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="docx-fields" parent="docx" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;- wordDocument:&lt;br&gt;&amp;nbsp;&amp;nbsp;XWPFDocument&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="196" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="docx-method-divider" parent="docx" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="docx-methods" parent="docx" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ visit(Paragraph): void&lt;br&gt;+ visit(Table): void&lt;br&gt;+ getResult(): byte[]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="196" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pdf" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«具体访问者»&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;PdfExportVisitor&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="184" width="196" x="425" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="pdf-field-divider" parent="pdf" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="pdf-fields" parent="pdf" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;- blocks: List&amp;lt;PdfBlock&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29" width="196" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="pdf-method-divider" parent="pdf" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="pdf-methods" parent="pdf" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ visit(Paragraph): void&lt;br&gt;+ visit(Table): void&lt;br&gt;+ getResult(): byte[]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="196" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="html" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«具体访问者»&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;HtmlExportVisitor&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="184" width="196" x="629" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="html-field-divider" parent="html" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="html-fields" parent="html" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;- html: StringBuilder&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29" width="196" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="html-method-divider" parent="html" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="html-methods" parent="html" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ visit(Paragraph): void&lt;br&gt;+ visit(Table): void&lt;br&gt;+ getResult(): byte[]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="196" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="markdown" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=middle;startSize=46;horizontal=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#000000;swimlaneFillColor=#FFFFFF;swimlaneLine=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;span style=&quot;font-weight:400;font-size:11px;color:#000000;letter-spacing:0.3px;&quot;&gt;«具体访问者»&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px;color:#000000;&quot;&gt;MarkdownExportVisitor&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="184" width="196" x="833" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="markdown-field-divider" parent="markdown" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="markdown-fields" parent="markdown" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;- markdown: StringBuilder&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29" width="196" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="markdown-method-divider" parent="markdown" style="line;strokeWidth=1;fillColor=none;strokeColor=#000000;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="196" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="markdown-methods" parent="markdown" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=11;spacingRight=8;spacingTop=4;spacingBottom=4;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#000000;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;+ visit(Paragraph): void&lt;br&gt;+ visit(Table): void&lt;br&gt;+ getResult(): byte[]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="196" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="shape=note;size=14;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=8;spacingTop=2;spacingBottom=2;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;html=1;" value="&lt;div style=&quot;line-height:1.45;&quot;&gt;&lt;b style=&quot;color:#000000;&quot;&gt;关键调用&lt;/b&gt;&lt;br&gt;visitor = format.newVisitor()&lt;br&gt;document.accept(visitor)&lt;br&gt;result = visitor.getResult()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="94" width="222" x="24" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="client-use" edge="1" parent="1" source="client" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#000000;strokeWidth=1.4;endArrow=open;endFill=0;endSize=11;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="visitor" value="依赖">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="document-use" edge="1" parent="1" source="document" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#000000;strokeWidth=1.4;endArrow=open;endFill=0;endSize=11;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="visitor" value="依赖">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="element-use" edge="1" parent="1" source="element" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#000000;strokeWidth=1.4;endArrow=open;endFill=0;endSize=11;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.22;exitY=0;entryX=1;entryY=0.86;" target="visitor" value="依赖">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-link" edge="1" parent="1" source="client" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=4 4;strokeColor=#000000;strokeWidth=1.2;endArrow=none;exitX=0.25;exitY=1;entryX=0.32;entryY=0;" target="note" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="document-elements" edge="1" parent="1" source="document" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;startArrow=diamond;startFill=0;startSize=16;endArrow=none;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="element" value="聚合&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;elements: 0..*&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paragraph-is-element" edge="1" parent="1" source="paragraph" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;endArrow=block;endFill=0;endSize=13;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.166667;entryY=1;" target="element" value="泛化">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="table-is-element" edge="1" parent="1" source="table" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;endArrow=block;endFill=0;endSize=13;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.797619;entryY=1;" target="element" value="泛化">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="txt-realizes" edge="1" parent="1" source="txt" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#000000;strokeWidth=1.4;endArrow=block;endFill=0;endSize=13;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitY=0;entryY=1;exitX=0.5;entryX=0.06;" target="visitor" value="实现">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="docx-realizes" edge="1" parent="1" source="docx" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#000000;strokeWidth=1.4;endArrow=block;endFill=0;endSize=13;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitY=0;entryY=1;exitX=0.5;entryX=0.28;" target="visitor" value="实现">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pdf-realizes" edge="1" parent="1" source="pdf" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#000000;strokeWidth=1.4;endArrow=block;endFill=0;endSize=13;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitY=0;entryY=1;exitX=0.5;entryX=0.5;" target="visitor" value="实现">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="html-realizes" edge="1" parent="1" source="html" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#000000;strokeWidth=1.4;endArrow=block;endFill=0;endSize=13;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitY=0;entryY=1;exitX=0.5;entryX=0.72;" target="visitor" value="实现">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="markdown-realizes" edge="1" parent="1" source="markdown" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#000000;strokeWidth=1.4;endArrow=block;endFill=0;endSize=13;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitY=0;entryY=1;exitX=0.5;entryX=0.92;" target="visitor" value="实现">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
